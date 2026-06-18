@@ -1,0 +1,81 @@
+- Super admin
+Manager@instant.nz
+Manager123
+- normal admin
+admin@instantprint.com
+admin123
+-normal admin
+staff@instantprint.com
+staff123
+
+====================================
+PROJECT OVERVIEW
+====================================
+
+Instantprint is a dynamic printing website developed for Assessment 2. The website allows customers to view printing services, browse Flyers and Trifolds, submit quote enquiries, upload artwork files, and contact the business.
+
+The admin panel allows staff to manage website content and business data, including categories, products, pricing, specials, enquiries, orders, customers, and artwork files.
+
+
+====================================
+MAIN FEATURES
+====================================
+
+Customer Website:
+- Home page
+- About page
+- Flyers page
+- Trifolds page
+- Search page
+- Contact page
+- Quote enquiry form
+- Artwork upload feature
+
+Admin Panel:
+- Secure admin login
+- Dashboard
+- Manage categories
+- Manage products
+- Manage pricing
+- Manage specials/promotions
+- Manage enquiries
+- Manage orders
+- Manage customers
+- Manage uploaded artwork
+
+
+====================================
+HOW TO TEST THE WEBSITE
+====================================
+
+1. Open the live website link.
+2. Browse the customer pages: Home, About, Flyers, Trifolds, Search, and Contact.
+3. Submit a quote enquiry from the Flyers or Trifolds page.
+4. Upload an artwork file using the quote form.
+5. Open the admin panel link.
+6. Login using the admin credentials provided above.
+7. Go to Enquiries to view submitted quote requests.
+8. Test CRUD operations in Categories, Products, Pricing, and Specials.
+9. Check Orders, Customers, and Artwork sections from the admin panel.
+
+
+====================================
+DATABASE INFORMATION
+====================================
+
+Database Name:
+instantprintdb
+
+SQL File Included:
+instantprintdb.sql
+
+
+====================================
+SETUP NOTES
+====================================
+
+1. Upload all website source files to the hosting public folder.
+2. Import instantprintdb.sql into phpMyAdmin.
+3. Update includes/config.php if the database username, password, host, or database name are different on the live server.
+4. Make sure the uploads folder has write permission so customer artwork files can be uploaded.
+5. Use the login credentials above to test the admin panel.
